@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="no">
+<html lang="nb">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,6 +23,23 @@
   <meta name="theme-color" content="#efe8dc">
   <meta name="apple-mobile-web-app-title" content="Puzzle-A-Day">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "A-Puzzle-A-Day",
+    "alternateName": ["A Puzzle A Day", "Puzzle-A-Day", "Kalenderpuslespill"],
+    "description": "Et nytt kalenderpuslespill hver dag: legg de åtte brikkene på brettet slik at bare dagens måned og dato vises. Gratis i nettleseren, med statistikk, milepæler og hint.",
+    "url": "https://www.hausnes.no/a-puzzle-a-day/",
+    "image": "https://www.hausnes.no/bileter/prosjekt/a-puzzle-a-day.png",
+    "inLanguage": "nb",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Alle (nettleser)",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NOK" },
+    "author": { "@type": "Person", "name": "Jo Bjørnar Hausnes", "url": "https://www.hausnes.no/" }
+  }
+  </script>
 </head>
 <body>
   <header class="top">
@@ -66,6 +83,16 @@
       <p class="privacy-note">Besøksstatistikk: hvis du sier ja, teller vi besøk med Google Analytics.
         <button type="button" id="btn-analytics">Endre valget</button></p>
     </details>
+
+    <footer class="about">
+      <p>A-Puzzle-A-Day er en digital versjon av kalenderpuslespillet fra DragonFjord. Hver dag får du en ny
+        oppgave: dekk hele brettet med de åtte brikkene, slik at bare dagens måned og dato står igjen.
+        Alle de 366 datoene i året kan løses. Spillet er gratis, fungerer med mus, tastatur og berøring,
+        og husker statistikken din i nettleseren.</p>
+      <p>Laget av <a href="https://www.hausnes.no/">Jo Bjørnar Hausnes</a> ·
+        <a href="https://github.com/hausnes/a-puzzle-a-day">Kildekode på GitHub</a> ·
+        <a href="https://www.hausnes.no/#prosjekt">Flere prosjekter</a></p>
+    </footer>
   </main>
 
   <div id="win" class="modal" hidden>

@@ -2,7 +2,7 @@
 
 Digital versjon av A-Puzzle-A-Day (DragonFjord).
 
-Spill live-versjonen her: https://hausnes.github.io/a-puzzle-a-day
+Spill live-versjonen her: https://www.hausnes.no/a-puzzle-a-day/
 
 A‑Puzzle‑A‑Day Deluxe er et kalenderutfordrings‑puslespill der åtte trebiter skal plasseres i en ramme slik at én måned og én dag vises.
 

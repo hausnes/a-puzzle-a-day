@@ -470,6 +470,16 @@ main { padding: 0 16px 24px; }
 .help ul { padding-left: 20px; }
 .help li { margin: 4px 0; }
 
+.about {
+  max-width: 640px;
+  margin: 16px auto 0;
+  padding: 0 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+.about a { color: inherit; }
+
 kbd {
   display: inline-block;
   padding: 0 5px;
